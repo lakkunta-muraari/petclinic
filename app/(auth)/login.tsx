@@ -196,7 +196,7 @@ const styles = StyleSheet.create({
   card: {
     borderRadius: BorderRadius['2xl'],
     padding: Spacing.xl,
-    marginTop: -50,
+    marginTop: -30,
     ...Shadows.lg,
   },
   cardHeader: { marginBottom: Spacing.xl },
